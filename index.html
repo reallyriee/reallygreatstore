@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Website Pertamaku!</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            text-align: center;
+            padding: 50px;
+            background-color: #f0f8ff;
+        }
+        h1 {
+            color: #ff6b6b;
+        }
+        .container {
+            max-width: 800px;
+            margin: 0 auto;
+            background: white;
+            padding: 30px;
+            border-radius: 20px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+        }
+        button {
+            background: #4CAF50;
+            color: white;
+            border: none;
+            padding: 15px 30px;
+            font-size: 18px;
+            border-radius: 10px;
+            cursor: pointer;
+            margin: 20px;
+        }
+        button:hover {
+            background: #45a049;
+        }
+        .emoji {
+            font-size: 50px;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="emoji">🎉</div>
+        <h1>HALO DUNIA!</h1>
+        <h2>Ini adalah website pertamaku!</h2>
+        <p>Saya baru saja membuat website sendiri menggunakan Vercel.</p>
+        
+        <div style="background: #e3f2fd; padding: 20px; border-radius: 10px; margin: 20px 0;">
+            <h3>📢 Pengumuman Penting!</h3>
+            <p>Saya berhasil membuat website tanpa perlu coding skill!</p>
+        </div>
+        
+        <button onclick="tampilkanPesan()">Klik Saya!</button>
+        <p id="pesan"></p>
+        
+        <div style="margin-top: 30px; border-top: 2px dashed #ccc; padding-top: 20px;">
+            <h4>Fitur Website Saya:</h4>
+            <p>✅ Live di internet</p>
+            <p>✅ Bisa diakses semua orang</p>
+            <p>✅ GRATIS selamanya</p>
+            <p>✅ Aman dengan HTTPS</p>
+        </div>
+    </div>
+
+    <script>
+        function tampilkanPesan() {
+            document.getElementById('pesan').innerHTML = 
+                '<h3 style="color: green;">🎊 SELAMAT! 🎊</h3>' +
+                '<p>Anda berhasil membuat website interaktif pertama!</p>';
+        }
+        
+        // Tampilkan pesan selamat datang
+        alert("Selamat datang di website pertama Anda! 👋");
+    </script>
+</body>
+</html>
